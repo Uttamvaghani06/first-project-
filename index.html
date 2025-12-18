@@ -1,0 +1,189 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>BrewVerse Cafe | Fresh Coffee, Warm Moments</title>
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700&family=Playfair+Display:ital,wght@0,400;0,700;1,400&display=swap" rel="stylesheet">
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="css/style.css">
+    <!-- Font Awesome for Icons (using CDN) -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="container nav-container">
+            <a href="#" class="logo">Brew<span class="highlight">Verse</span>.</a>
+            <ul class="nav-links">
+                <li><a href="#home" class="active">Home</a></li>
+                <li><a href="#menu">Menu</a></li>
+                <li><a href="#about">About Us</a></li>
+                <li><a href="#reservation">Reservation</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+            <div class="hamburger">
+                <i class="fas fa-bars"></i>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <header id="home" class="hero">
+        <div class="hero-content">
+            <h1 class="hero-title">Fresh Coffee, <br> Warm Moments.</h1>
+            <p class="hero-subtitle">Experience the perfect blend of cozy ambiance and premium flavors.</p>
+            <div class="hero-buttons">
+                <a href="#menu" class="btn btn-primary">View Menu</a>
+                <a href="#reservation" class="btn btn-secondary">Book a Table</a>
+            </div>
+        </div>
+    </header>
+
+    <!-- Features Section (Quick Highlights) -->
+    <section class="features">
+        <div class="container features-grid">
+            <div class="feature-item">
+                <i class="fas fa-coffee"></i>
+                <h3>Premium Beans</h3>
+                <p>Sourced from the best farms around the world.</p>
+            </div>
+            <div class="feature-item">
+                <i class="fas fa-certificate"></i>
+                <h3>Expert Baristas</h3>
+                <p>Crafting every cup with passion and precision.</p>
+            </div>
+            <div class="feature-item">
+                <i class="fas fa-mug-hot"></i>
+                <h3>Cozy Atmosphere</h3>
+                <p>The perfect spot to relax, work, or catch up.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Menu Section -->
+    <section id="menu" class="section menu-section">
+        <div class="container">
+            <div class="section-header">
+                <h2>Our Menu</h2>
+                <p>Discover our carefully curated selection of delights.</p>
+            </div>
+            
+            <div class="menu-categories">
+                <button class="category-btn active" data-category="all">All</button>
+                <button class="category-btn" data-category="coffee">Coffee</button>
+                <button class="category-btn" data-category="tea">Tea</button>
+                <button class="category-btn" data-category="dessert">Desserts</button>
+                <button class="category-btn" data-category="snacks">Snacks</button>
+            </div>
+
+            <div class="menu-grid" id="menu-grid">
+                <!-- Menu items will be injected here by JavaScript -->
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="section about-section">
+        <div class="container about-container">
+            <div class="about-text">
+                <h2>Our Story</h2>
+                <p>Founded in 2023, BrewVerse Cafe started with a simple mission: to bring people together over great coffee. We believe that a coffee shop is more than just a place to grab a caffeine fix; it's a community hub, a workspace, and a sanctuary.</p>
+                <br>
+                <p><strong>Our Promise:</strong> To serve only the freshest, ethically sourced ingredients in a warm and welcoming environment.</p>
+            </div>
+            <div class="about-image">
+                <!-- Using a placeholder div with background image via CSS -->
+                <div class="img-placeholder"></div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Reservation Section -->
+    <section id="reservation" class="section reservation-section">
+        <div class="container">
+            <div class="section-header">
+                <h2>Book a Table</h2>
+                <p>Reserve your spot for a memorable experience.</p>
+            </div>
+            <form id="reservation-form" class="reservation-form">
+                <div class="form-group">
+                    <label for="res-name">Name</label>
+                    <input type="text" id="res-name" required placeholder="John Doe">
+                </div>
+                <div class="form-group">
+                    <label for="res-phone">Mobile Number</label>
+                    <input type="tel" id="res-phone" required placeholder="+1 234 567 8900">
+                </div>
+                <div class="form-group">
+                    <label for="res-date">Date</label>
+                    <input type="date" id="res-date" required>
+                </div>
+                <div class="form-group">
+                    <label for="res-time">Time</label>
+                    <input type="time" id="res-time" required>
+                </div>
+                <div class="form-group">
+                    <label for="res-guests">Number of Guests</label>
+                    <input type="number" id="res-guests" min="1" max="20" required placeholder="2">
+                </div>
+                <button type="submit" class="btn btn-primary full-width">Confirm Booking</button>
+            </form>
+            <div id="reservation-message" class="form-message"></div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="section contact-section">
+        <div class="container contact-container">
+            <div class="contact-info">
+                <h2>Contact Us</h2>
+                <p>Have a question? We'd love to hear from you.</p>
+                <ul class="contact-details">
+                    <li><i class="fas fa-map-marker-alt"></i> 123 Coffee Lane, Brew City</li>
+                    <li><i class="fas fa-phone"></i> +1 (555) 123-4567</li>
+                    <li><i class="fas fa-envelope"></i> hello@brewverse.com</li>
+                </ul>
+            </div>
+            <div class="contact-form-wrapper">
+                <form id="contact-form" class="contact-form">
+                    <div class="form-group">
+                        <label for="con-name">Name</label>
+                        <input type="text" id="con-name" required placeholder="Your Name">
+                    </div>
+                    <div class="form-group">
+                        <label for="con-email">Email</label>
+                        <input type="email" id="con-email" required placeholder="your@email.com">
+                    </div>
+                    <div class="form-group">
+                        <label for="con-message">Message</label>
+                        <textarea id="con-message" rows="4" required placeholder="How can we help?"></textarea>
+                    </div>
+                    <button type="submit" class="btn btn-primary full-width">Send Message</button>
+                </form>
+                <div id="contact-message" class="form-message"></div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container footer-content">
+            <div class="footer-logo">Brew<span class="highlight">Verse</span>.</div>
+            <div class="social-links">
+                <a href="#"><i class="fab fa-instagram"></i></a>
+                <a href="#"><i class="fab fa-facebook-f"></i></a>
+                <a href="#"><i class="fab fa-twitter"></i></a>
+            </div>
+            <p class="copyright">&copy; 2025 BrewVerse Cafe. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <!-- Scripts -->
+    <script src="js/script.js"></script>
+</body>
+</html>
